@@ -105,7 +105,7 @@ São duas tarefas diferentes: colorir os símbolos do próprio padrão e marcar 
 ### [regex-colorizer](https://github.com/slevithan/regex-colorizer)
 
 - **Licença:** [MIT](https://github.com/slevithan/regex-colorizer/blob/master/LICENSE). **Versão:** 1.0.2, de 07/05/2025.
-- **Prós:** específico para regex de JavaScript, sem dependências. Retorna HTML pronto para um padrãoe pode ser carregado por CDN; oferece temas e destaca erros, com descrição ao passar o cursor.
+- **Prós:** específico para regex de JavaScript, sem dependências. Retorna HTML pronto para um padrão, pode ser carregado por CDN, oferece temas e destaca erros, com descrição ao passar o cursor.
 - **Contras:** o README declara suporte ao JavaScript ES2023, anterior à flag `v` do ES2024. Não é um editor e não marca correspondências no texto de teste. Introduz uma análise separada da usada na explicação.
 
 ### [RegExp nativo](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
