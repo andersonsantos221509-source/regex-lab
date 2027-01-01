@@ -12,7 +12,7 @@ Este documento define a identidade visual própria do regex-lab. Os valores abai
 
 ## 0. Contexto do repositório e layout assumido
 
-Na data desta especificação o repositório contém apenas o `README.md`. Não há HTML, CSS, pasta `docs/` anterior nem tokens definidos. O layout abaixo é **assumido** para orientar espaçamento, breakpoints e hierarquia. Quando a UI for implementada, este layout pode ser ajustado desde que os tokens e os estados desta especificação permaneçam.
+Na data desta especificação o repositório contém o `README.md` e ainda não tem HTML, CSS nem tokens definidos na `main`. O layout abaixo é **assumido** para orientar espaçamento, breakpoints e hierarquia. Quando a UI for implementada, este layout pode ser ajustado desde que os tokens e os estados desta especificação permaneçam.
 
 ### 0.1 Desktop (≥ 960px)
 
