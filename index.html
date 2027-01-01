@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>regex-lab</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>regex-lab</h1>
+      <p>Testador mínimo de expressões regulares em JavaScript.</p>
+
+      <label>
+        Padrão
+        <input id="pattern" type="text" value="\p{L}+" spellcheck="false" />
+      </label>
+
+      <label>
+        Flags
+        <input id="flags" type="text" value="gu" spellcheck="false" />
+      </label>
+
+      <label>
+        Texto
+        <textarea id="text" rows="6">Olá, regex-lab!</textarea>
+      </label>
+
+      <button id="run" type="button">Avaliar</button>
+      <p id="status" role="status"></p>
+      <pre id="output"></pre>
+    </main>
+    <script type="module" src="./src/ui.js"></script>
+  </body>
+</html>

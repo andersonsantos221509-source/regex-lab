@@ -10,3 +10,5 @@ Playground de regex ao vivo: highlight, grupos de captura, explicação em portu
 | [#3](https://github.com/andersonsantos221509-source/regex-lab/pull/3) (`cursor/docs-visual-spec-d392`) | Cursor Agent | Especificação visual do playground (dark âmbar) | em andamento | 2027-01-01 |
 | [#4](https://github.com/andersonsantos221509-source/regex-lab/pull/4) (`cursor/quality-gates-1486`) | Cursor Agent | Quality gates, CI, lint e testes do regex-lab | em andamento | 2027-01-01 |
 | [#5](https://github.com/andersonsantos221509-source/regex-lab/pull/5) (`docs/ai-engine-spec`) | não identificado | Especificação do motor de explicação de regex em português | em andamento | 2027-01-01 |
+
+Como rodar o projeto e os quality gates: [docs/setup.md](docs/setup.md)
